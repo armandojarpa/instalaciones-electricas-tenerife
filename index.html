@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instalaciones Eléctricas Tenerife (IET) | Viviendas, Bombeo, Porteros NFC y Boletines</title>
+    <meta name="description" content="Instalaciones Eléctricas Tenerife (IET) - JBL TECH INTEGRACIONES SL. Instalaciones eléctricas en viviendas, cuadros de control de bombas de presión (4-8 pisos), porteros automáticos y NFC, pequeñas automatizaciones y boletines CIE en Tenerife.">
+    <meta name="keywords" content="electricista Tenerife, instalaciones eléctricas viviendas Tenerife, cuadros bombeo agua Tenerife, porteros NFC Tenerife, boletín eléctrico CIE Tenerife, JBL Tech Integraciones SL, Filemón Espinoza">
+    <link rel="icon" type="image/jpeg" href="logo-iet-icono.jpg">
+    <style>
+        :root {
+            --bg-dark: #0f172a;
+            --bg-card: #1e293b;
+            --bg-card-hover: #273549;
+            --accent-yellow: #facc15;
+            --accent-yellow-hover: #eab308;
+            --whatsapp-green: #22c55e;
+            --whatsapp-hover: #16a34a;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --border-color: #334155;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        /* Navegación */
+        header {
+            background-color: rgba(15, 23, 42, 0.95);
+            border-bottom: 1px solid var(--border-color);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: 0.85rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            backdrop-filter: blur(8px);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+            color: var(--text-main);
+        }
+
+        .logo img {
+            height: 44px;
+            width: auto;
+            display: block;
+            border-radius: 6px;
+        }
+
+        .logo-fallback {
+            background-color: var(--accent-yellow);
+            color: #0f172a;
+            font-weight: 900;
+            font-size: 1.15rem;
+            padding: 0.35rem 0.65rem;
+            border-radius: 6px;
+            letter-spacing: 1px;
+        }
+
+        .logo-text {
+            font-weight: 700;
+            font-size: 1.05rem;
+            line-height: 1.2;
+        }
+
+        .logo-text span {
+            display: block;
+            font-size: 0.75rem;
+            color: var(--accent-yellow);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        nav {
+            display: flex;
+            gap: 1.4rem;
+        }
+
+        nav a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.92rem;
+            transition: color 0.2s;
+        }
+
+        nav a:hover {
+            color: var(--accent-yellow);
+        }
+
+        /* Hero / Portada */
+        .hero {
+            padding: 4rem 5% 4.5rem;
+            text-align: center;
+            background: radial-gradient(circle at top center, #1e293b 0%, #0f172a 75%);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .hero-logo-box {
+            max-width: 240px;
+            margin: 0 auto 1.25rem;
+        }
+
+        .hero-logo-box img {
+            width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+            border-radius: 14px;
+            border: 1px solid rgba(250, 204, 21, 0.25);
+        }
+
+        .hero-tag {
+            display: inline-block;
+            background-color: rgba(250, 204, 21, 0.14);
+            color: var(--accent-yellow);
+            border: 1px solid rgba(250, 204, 21, 0.35);
+            padding: 0.35rem 1rem;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1.25rem;
+        }
+
+        .hero h1 {
+            font-size: clamp(1.85rem, 4.2vw, 2.9rem);
+            font-weight: 800;
+            max-width: 900px;
+            margin: 0 auto 1.25rem;
+            line-height: 1.18;
+        }
+
+        .hero h1 span {
+            color: var(--accent-yellow);
+        }
+
+        .hero p {
+            color: #cbd5e1;
+            font-size: 1.08rem;
+            max-width: 720px;
+            margin: 0 auto 2.25rem;
+        }
+
+        .cta-group {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.6rem;
+            padding: 0.9rem 1.75rem;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: transform 0.15s, background-color 0.2s;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .btn-whatsapp {
+            background-color: var(--whatsapp-green);
+            color: #ffffff;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: var(--whatsapp-hover);
+        }
+
+        .btn-call {
+            background-color: var(--accent-yellow);
+            color: #0f172a;
+        }
+
+        .btn-call:hover {
+            background-color: var(--accent-yellow-hover);
+        }
+
+        /* Secciones Generales */
+        section {
+            padding: 4.25rem 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 2.75rem;
+        }
+
+        .section-title h2 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .section-title p {
+            color: var(--text-muted);
+            max-width: 650px;
+            margin: 0 auto;
+        }
+
+        /* Grid de 4 Servicios Principales */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 1.75rem;
+            transition: background-color 0.2s, border-color 0.2s, transform 0.2s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            background-color: var(--bg-card-hover);
+            border-color: var(--accent-yellow);
+            transform: translateY(-3px);
+        }
+
+        .card-badge {
+            align-self: flex-start;
+            background-color: rgba(250, 204, 21, 0.12);
+            color: var(--accent-yellow);
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+            margin-bottom: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .card h3 {
+            font-size: 1.22rem;
+            margin-bottom: 0.75rem;
+            color: var(--text-main);
+        }
+
+        .card p {
+            color: var(--text-muted);
+            font-size: 0.94rem;
+        }
+
+        /* Franja Destacada: Comunidades, Bombeo y Edificios */
+        .building-highlight {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            border: 1px solid var(--accent-yellow);
+            border-radius: 16px;
+            padding: 2.5rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .building-highlight h3 {
+            font-size: 1.65rem;
+            color: var(--text-main);
+            margin-bottom: 0.75rem;
+            line-height: 1.25;
+        }
+
+        .building-highlight h3 span {
+            color: var(--accent-yellow);
+        }
+
+        .building-highlight p {
+            color: var(--text-muted);
+            font-size: 0.96rem;
+            margin-bottom: 1rem;
+        }
+
+        .building-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.85rem;
+        }
+
+        .building-list li {
+            background-color: rgba(15, 23, 42, 0.7);
+            border: 1px solid var(--border-color);
+            padding: 0.9rem 1.1rem;
+            border-radius: 10px;
+            font-size: 0.92rem;
+            color: #e2e8f0;
+        }
+
+        .building-list li strong {
+            color: var(--accent-yellow);
+            display: block;
+            margin-bottom: 0.2rem;
+            font-size: 0.98rem;
+        }
+
+        /* Garantías / Ventajas */
+        .features-box {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 2.25rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.75rem;
+        }
+
+        .feature-item h4 {
+            color: var(--accent-yellow);
+            font-size: 1.08rem;
+            margin-bottom: 0.4rem;
+        }
+
+        .feature-item p {
+            color: var(--text-muted);
+            font-size: 0.92rem;
+        }
+
+        /* Galería con Carruseles de 5 Fotos */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .gallery-item {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.2s, border-color 0.2s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-4px);
+            border-color: var(--accent-yellow);
+        }
+
+        .carousel-container {
+            position: relative;
+            height: 240px;
+            width: 100%;
+            background-color: #0b1120;
+            overflow: hidden;
+        }
+
+        .carousel-slide {
+            position: absolute;
+            inset: 0;
+            opacity: 0;
+            transition: opacity 0.6s ease-in-out;
+            pointer-events: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .carousel-slide.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .carousel-slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Pantalla de espera con elemento giratorio si aún no está la foto */
+        .spinner-placeholder {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle, #1e293b 0%, #0f172a 100%);
+            color: #f8fafc;
+            text-align: center;
+            padding: 1rem;
+        }
+
+        .spinner-ring {
+            width: 44px;
+            height: 44px;
+            border: 4px solid rgba(255, 255, 255, 0.18);
+            border-top-color: #ffffff;
+            border-right-color: var(--accent-yellow);
+            border-radius: 50%;
+            animation: spinLoader 1s linear infinite;
+            margin-bottom: 0.75rem;
+        }
+
+        @keyframes spinLoader {
+            to { transform: rotate(360deg); }
+        }
+
+        .spinner-label {
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: #ffffff;
+            letter-spacing: 0.4px;
+        }
+
+        .spinner-sub {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            margin-top: 0.2rem;
+        }
+
+        /* Etiqueta de número de foto (1/5) */
+        .slide-counter {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: rgba(15, 23, 42, 0.82);
+            color: var(--accent-yellow);
+            border: 1px solid rgba(250, 204, 21, 0.35);
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 0.2rem 0.55rem;
+            border-radius: 999px;
+            z-index: 5;
+        }
+
+        /* Botones anterior / siguiente del carrusel */
+        .carousel-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: rgba(15, 23, 42, 0.75);
+            color: #ffffff;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            z-index: 6;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background-color 0.2s, color 0.2s;
+        }
+
+        .carousel-btn:hover {
+            background-color: var(--accent-yellow);
+            color: #0f172a;
+        }
+
+        .carousel-btn.prev { left: 8px; }
+        .carousel-btn.next { right: 8px; }
+
+        /* Puntos indicadores inferiores (1 al 5) */
+        .carousel-dots {
+            position: absolute;
+            bottom: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 6px;
+            z-index: 6;
+            background-color: rgba(15, 23, 42, 0.65);
+            padding: 4px 8px;
+            border-radius: 999px;
+        }
+
+        .carousel-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.4);
+            cursor: pointer;
+            transition: background-color 0.2s, transform 0.2s;
+        }
+
+        .carousel-dot.active {
+            background-color: var(--accent-yellow);
+            transform: scale(1.25);
+        }
+
+        .gallery-caption {
+            padding: 1.15rem;
+            font-size: 0.94rem;
+            color: var(--text-main);
+            font-weight: 500;
+        }
+
+        /* Zonas y Contacto */
+        .contact-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 2.5rem;
+        }
+
+        .zones-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .zone-pill {
+            background-color: var(--bg-dark);
+            border: 1px solid var(--border-color);
+            padding: 0.35rem 0.75rem;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .contact-card-item {
+            background-color: var(--bg-dark);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            padding: 0.95rem 1.25rem;
+            margin-bottom: 0.85rem;
+        }
+
+        .contact-card-item span {
+            display: block;
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--accent-yellow);
+            font-weight: 700;
+            margin-bottom: 0.2rem;
+        }
+
+        .contact-card-item a,
+        .contact-card-item p {
+            color: var(--text-main);
+            font-size: 1.02rem;
+            font-weight: 600;
+            text-decoration: none;
+            margin: 0;
+        }
+
+        .contact-card-item a:hover {
+            color: var(--accent-yellow);
+        }
+
+        /* Botón Flotante WhatsApp */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 22px;
+            right: 22px;
+            background-color: var(--whatsapp-green);
+            color: #fff;
+            padding: 0.85rem 1.25rem;
+            border-radius: 50px;
+            font-weight: 700;
+            text-decoration: none;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            z-index: 999;
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        .whatsapp-float:hover {
+            background-color: var(--whatsapp-hover);
+            transform: scale(1.05);
+        }
+
+        /* Footer */
+        footer {
+            border-top: 1px solid var(--border-color);
+            padding: 2.5rem 5%;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.88rem;
+            margin-top: 2rem;
+        }
+
+        footer .brand-footer {
+            color: var(--text-main);
+            font-weight: 700;
+            margin-bottom: 0.35rem;
+            font-size: 0.98rem;
+        }
+
+        .legal-links {
+            margin-top: 1rem;
+            display: flex;
+            justify-content: center;
+            gap: 1.25rem;
+            flex-wrap: wrap;
+        }
+
+        .legal-links a {
+            color: var(--accent-yellow);
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        .legal-links a:hover {
+            text-decoration: underline;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav {
+                display: none;
+            }
+            .hero {
+                padding: 3rem 5% 3rem;
+            }
+            .contact-container, .features-box, .building-highlight {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Cabecera -->
+    <header>
+        <a href="#" class="logo">
+            <img src="logo-iet-icono.jpg" alt="IET" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+            <span class="logo-fallback" style="display:none;">IET</span>
+            <div class="logo-text">
+                Instalaciones Eléctricas
+                <span>Tenerife · IET</span>
+            </div>
+        </a>
+        <nav>
+            <a href="#servicios">Servicios</a>
+            <a href="#comunidades">Comunidades y Bombeo</a>
+            <a href="#garantias">Garantías</a>
+            <a href="#trabajos">Trabajos</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <!-- Portada / Hero -->
+    <div class="hero">
+        <div class="hero-logo-box">
+            <img src="logo-iet-completo.jpg" alt="Logotipo Instalaciones Eléctricas Tenerife IET" onerror="this.style.display='none';">
+        </div>
+        <div class="hero-tag">⚡ Instalador Autorizado en Tenerife · Viviendas y Comunidades</div>
+	<h1>
+	    Instalaciones Eléctricas<br>
+	    <span>Control de Bombas de Presión</span><br>
+	    Porteros NFC y Boletines (CIE)
+	</h1>
+        <p>Soluciones eléctricas seguras y pequeñas automatizaciones para viviendas particulares, edificios de 4 a 8 plantas y cuartos de grupos de presión en toda la isla.</p>
+        
+        <div class="cta-group">
+            <a href="https://wa.me/34624978227?text=Hola%20Filem%C3%B3n,%20vi%20la%20web%20de%20Instalaciones%20El%C3%A9ctricas%20Tenerife%20(IET)%20y%20me%20gustar%C3%ADa%20pedir%20presupuesto." target="_blank" rel="noopener" class="btn btn-whatsapp">
+                💬 Presupuesto por WhatsApp
+            </a>
+            <a href="tel:+34624978227" class="btn btn-call">
+                📞 Llamar: 624 97 82 27
+            </a>
+        </div>
+    </div>
+
+    <!-- Sección 1: Los 4 Pilares Principales -->
+    <section id="servicios">
+        <div class="section-title">
+            <h2>Nuestras Especialidades</h2>
+            <p>Servicio técnico integral para hogares, comunidades de propietarios y administradores de fincas.</p>
+        </div>
+
+        <div class="services-grid">
+            <div class="card">
+                <span class="card-badge">Viviendas y Reformas</span>
+                <h3>Instalaciones Eléctricas Domiciliarias</h3>
+                <p>Obra nueva, renovación completa de cableado antiguo, cuadros generales de mando y protección, iluminación LED de bajo consumo y localización de averías.</p>
+            </div>
+
+            <div class="card">
+                <span class="card-badge">Edificios 4–8 Plantas</span>
+                <h3>Cuadros de Bombeo y Presión de Agua</h3>
+                <p>Montaje, cableado y automatización de cuadros eléctricos para salas de bombas de presión en edificios de viviendas: alternancia de bombas, presostatos y sondas de nivel.</p>
+            </div>
+
+            <div class="card">
+                <span class="card-badge">Control de Accesos</span>
+                <h3>Porteros Automáticos y Sistemas NFC</h3>
+                <p>Instalación y sustitución de porteros convencionales, videoporteros y sistemas modernos de apertura por proximidad con llaveros o tarjetas NFC en portales y garajes.</p>
+            </div>
+
+            <div class="card">
+                <span class="card-badge">Legalización Oficial</span>
+                <h3>Boletines Eléctricos (Certificados CIE)</h3>
+                <p>Emisión de Certificados de Instalación Eléctrica autorizados para altas nuevas de suministro, cambios de titularidad, aumentos de potencia y reformas.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección 2: Franja Especial Comunidades y Edificios -->
+    <section id="comunidades" style="padding-top: 1rem;">
+        <div class="building-highlight">
+            <div>
+                <span class="card-badge">Comunidades y Administradores de Fincas</span>
+                <h3>Especialistas en <span>Cuartos de Bombas</span> y Accesos de Edificios</h3>
+                <p>Los edificios de mediana altura (4 a 8 plantas) requieren salas de máquinas y sistemas de acceso fiables que no dejen a los vecinos sin agua ni seguridad.</p>
+                <p>Diseñamos y saneamos maniobras eléctricas a medida con componentes industriales de primera calidad y esquemas claros para facilitar el mantenimiento.</p>
+            </div>
+
+            <ul class="building-list">
+                <li>
+                    <strong>💧 Salas de Control de Bombeo de Agua</strong>
+                    Cuadros de mando y protección para grupos de presión, conmutación automática entre bombas, protección contra trabajo en seco y relés térmicos.
+                </li>
+                <li>
+                    <strong>🔑 Modernización de Porteros y Apertura NFC</strong>
+                    Cambio de placas antiguas a porteros digitales o videoporteros con lectores NFC integrados para acceso rápido sin llaves físicas copiables.
+                </li>
+                <li>
+                    <strong>⚙️ Pequeñas Automatizaciones y Zonas Comunes</strong>
+                    Temporizadores de escalera, sensores de movimiento LED en portales/garajes y adecuación de cuartos de contadores según REBT.
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Sección 3: Garantías -->
+    <section id="garantias">
+        <div class="section-title">
+            <h2>¿Por qué confiar en IET?</h2>
+            <p>Rigor técnico, seguridad normativa y atención directa con el instalador.</p>
+        </div>
+
+        <div class="features-box">
+            <div class="feature-item">
+                <h4>✔ Instalador Autorizado CIE</h4>
+                <p>Capacitado para firmar boletines eléctricos y legalizar instalaciones conforme al Reglamento Electrotécnico para Baja Tensión (REBT).</p>
+            </div>
+            <div class="feature-item">
+                <h4>✔ Automatización y Control</h4>
+                <p>Experiencia real en maniobras de bombeo, presostatos, temporización y control de accesos electrónicos.</p>
+            </div>
+            <div class="feature-item">
+                <h4>✔ Primeras Marcas</h4>
+                <p>Trabajamos con protecciones y mecanismos homologados (Schneider, Hager, Legrand, Fermax, Tegui).</p>
+            </div>
+            <div class="feature-item">
+                <h4>✔ Presupuesto Sin Compromiso</h4>
+                <p>Visita técnica en Tenerife, diagnóstico claro y acabados limpios con cuadros totalmente etiquetados.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección 4: Trabajos Realizados (3 Carruseles Automáticos de 5 Imágenes JPG cada uno) -->
+    <section id="trabajos">
+        <div class="section-title">
+            <h2>Trabajos y Montajes</h2>
+            <p>Galería rotativa de cuadros de control, sistemas de acceso e instalaciones eléctricas en Tenerife (5 fotos por categoría).</p>
+        </div>
+
+        <div class="gallery-grid">
+            <!-- CARRUSEL 1: BOMBEO (bombeo1.jpg a bombeo5.jpg) -->
+            <div class="gallery-item">
+                <div class="carousel-container" data-carousel="0">
+                    <span class="slide-counter">1 / 5</span>
+                    <button class="carousel-btn prev" onclick="moverCarrusel(0, -1)" aria-label="Anterior">‹</button>
+                    <button class="carousel-btn next" onclick="moverCarrusel(0, 1)" aria-label="Siguiente">›</button>
+
+                    <div class="carousel-slide active">
+                        <img src="bombeo1.jpg" alt="Cuadro de bombeo 1" onerror="mostrarSpinner(this, 'bombeo1.jpg', 'Foto 1 de 5')">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="bombeo2.jpg" alt="Cuadro de bombeo 2" onerror="mostrarSpinner(this, 'bombeo2.jpg', 'Foto 2 de 5')">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="bombeo3.jpg" alt="Cuadro de bombeo 3" onerror="mostrarSpinner(this, 'bombeo3.jpg', 'Foto 3 de 5')">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="bombeo4.jpg" alt="Cuadro de bombeo 4" onerror="mostrarSpinner(this, 'bombeo4.jpg', 'Foto 4 de 5')">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="bombeo5.jpg" alt="Cuadro de bombeo 5" onerror="mostrarSpinner(this, 'bombeo5.jpg', 'Foto 5 de 5')">
+                    </div>
+
+                    <div class="carousel-dots">
+                        <span class="carousel-dot active" onclick="irASlide(0, 0)"></span>
+                        <span class="carousel-dot" onclick="irASlide(0, 1)"></span>
+                        <span class="carousel-dot" onclick="irASlide(0, 2)"></span>
+                        <span class="carousel-dot" onclick="irASlide(0, 3)"></span>
+                        <span class="carousel-dot" onclick="irASlide(0, 4)"></span>
+                    </div>
+                </div>
+                <div class="gallery-caption">Cuadro de control y maniobra para grupo de presión de agua en edificio</div>
+            </div>
+
+            <!-- CARRUSEL 2: PORTEROS Y NFC (portero1.jpg a portero5.jpg) -->
+            <div class="gallery-item">
+                <div class="carousel-container" data-carousel="1">
+                    <span class="slide-counter">1 / 5</span>
+                    <button class="carousel-btn prev" onclick="moverCarrusel(1, -1)" aria-label="Anterior">‹</button>
+                    <button class="carousel-btn next" onclick="moverCarrusel(1, 1)" aria-label="Siguiente">›</button>
+
+                    <div class="carousel-slide active">
+                        <img src="portero1.jpg" alt="Portero y NFC 1" onerror="mostrarSpinner(this, 'portero1.jpg', 'Foto 1 de 5')">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="portero2.jpg" alt="Portero y NFC 2" onerror="mostrarSpinner(this, 'portero2.jpg', 'Foto 2 de 5')">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="portero3.jpg" alt="Portero y NFC 3" onerror="mostrarSpinner(this, 'portero3.jpg', 'Foto 3 de 5')">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="portero4.jpg" alt="Portero y NFC 4" onerror="mostrarSpinner(this, 'portero4.jpg', 'Foto 4 de 5')">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="portero5.jpg" alt="Portero y NFC 5" onerror="mostrarSpinner(this, 'portero5.jpg', 'Foto 5 de 5')">
+                    </div>
+
+                    <div class="carousel-dots">
+                        <span class="carousel-dot active" onclick="irASlide(1, 0)"></span>
+                        <span class="carousel-dot" onclick="irASlide(1, 1)"></span>
+                        <span class="carousel-dot" onclick="irASlide(1, 2)"></span>
+                        <span class="carousel-dot" onclick="irASlide(1, 3)"></span>
+                        <span class="carousel-dot" onclick="irASlide(1, 4)"></span>
+                    </div>
+                </div>
+                <div class="gallery-caption">Instalación de portero automático y control de acceso por proximidad NFC</div>
+            </div>
+
+            <!-- CARRUSEL 3: VIVIENDAS Y BOLETINES (vivienda1.jpg a vivienda5.jpg) -->
+            <div class="gallery-item">
+                <div class="carousel-container" data-carousel="2">
+                    <span class="slide-counter">1 / 5</span>
+                    <button class="carousel-btn prev" onclick="moverCarrusel(2, -1)" aria-label="Anterior">‹</button>
+                    <button class="carousel-btn next" onclick="moverCarrusel(2, 1)" aria-label="Siguiente">›</button>
+
+                    <div class="carousel-slide active">
+                        <img src="vivienda1.jpg" alt="Cuadro vivienda 1" onerror="mostrarSpinner(this, 'vivienda1.jpg', 'Foto 1 de 5')">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="vivienda2.jpg" alt="Cuadro vivienda 2" onerror="mostrarSpinner(this, 'vivienda2.jpg', 'Foto 2 de 5')">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="vivienda3.jpg" alt="Cuadro vivienda 3" onerror="mostrarSpinner(this, 'vivienda3.jpg', 'Foto 3 de 5')">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="vivienda4.jpg" alt="Cuadro vivienda 4" onerror="mostrarSpinner(this, 'vivienda4.jpg', 'Foto 4 de 5')">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="vivienda5.jpg" alt="Cuadro vivienda 5" onerror="mostrarSpinner(this, 'vivienda5.jpg', 'Foto 5 de 5')">
+                    </div>
+
+                    <div class="carousel-dots">
+                        <span class="carousel-dot active" onclick="irASlide(2, 0)"></span>
+                        <span class="carousel-dot" onclick="irASlide(2, 1)"></span>
+                        <span class="carousel-dot" onclick="irASlide(2, 2)"></span>
+                        <span class="carousel-dot" onclick="irASlide(2, 3)"></span>
+                        <span class="carousel-dot" onclick="irASlide(2, 4)"></span>
+                    </div>
+                </div>
+                <div class="gallery-caption">Renovación de cuadro eléctrico en vivienda y emisión de Boletín CIE</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección 5: Zonas y Contacto -->
+    <section id="contacto">
+        <div class="section-title">
+            <h2>Zonas de Servicio y Contacto</h2>
+            <p>¿Necesitas presupuesto para una vivienda, un boletín CIE o el cuadro de bombas de tu comunidad?</p>
+        </div>
+
+        <div class="contact-container">
+            <div>
+                <h3>Cobertura en toda la isla</h3>
+                <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 0.5rem;">
+                    Atención a domicilios particulares, comunidades de propietarios y administradores de fincas en Tenerife:
+                </p>
+                <div class="zones-list">
+                    <span class="zone-pill">Santa Cruz de Tenerife</span>
+                    <span class="zone-pill">San Cristóbal de La Laguna</span>
+                    <span class="zone-pill">El Rosario / Radazul</span>
+                    <span class="zone-pill">Candelaria</span>
+                    <span class="zone-pill">Tacoronte</span>
+                    <span class="zone-pill">La Orotava</span>
+                    <span class="zone-pill">Puerto de la Cruz</span>
+                    <span class="zone-pill">Arona / Adeje</span>
+                    <span class="zone-pill">Granadilla / San Miguel</span>
+                </div>
+                <p style="color: var(--text-muted); font-size: 0.9rem;">
+                    Puedes enviarnos por WhatsApp una foto del cuadro eléctrico, del portero o de la sala de bombas para orientarte rápidamente.
+                </p>
+            </div>
+
+            <div>
+                <h3 style="margin-bottom: 1rem;">Contacto Directo</h3>
+
+                <div class="contact-card-item">
+                    <span>Empresa Titular</span>
+                    <p>JBL TECH INTEGRACIONES SL</p>
+                </div>
+
+                <div class="contact-card-item">
+                    <span>Instalador Autorizado</span>
+                    <p>Filemón Espinoza</p>
+                </div>
+
+                <div class="contact-card-item">
+                    <span>Teléfono / WhatsApp</span>
+                    <a href="tel:+34624978227">+34 624 97 82 27</a>
+                </div>
+
+                <div class="contact-card-item">
+                    <span>Correo Electrónico</span>
+                    <a href="mailto:armandojarpa@gmail.com">armandojarpa@gmail.com</a>
+                </div>
+
+                <div class="contact-card-item">
+                    <span>Horario de Atención</span>
+                    <p style="font-size: 0.95rem; font-weight: 500;">Lunes a Viernes de 08:00 a 19:00 (Consultar urgencias)</p>
+                </div>
+
+                <div style="margin-top: 1.25rem;">
+                    <a href="https://wa.me/34624978227?text=Hola%20Filem%C3%B3n,%20necesito%20consultar%20por%20un%20servicio%20el%C3%A9ctrico%20en%20Tenerife." target="_blank" rel="noopener" class="btn btn-whatsapp" style="width: 100%;">
+                        💬 Enviar mensaje por WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Botón Flotante WhatsApp -->
+    <a href="https://wa.me/34624978227?text=Hola%20Filem%C3%B3n,%20quisiera%20pedir%20presupuesto." target="_blank" rel="noopener" class="whatsapp-float">
+        💬 WhatsApp
+    </a>
+
+    <!-- Pie de página -->
+    <footer>
+        <div class="brand-footer">Instalaciones Eléctricas Tenerife (IET) · JBL TECH INTEGRACIONES SL</div>
+        <p>© 2026 JBL TECH INTEGRACIONES SL. Todos los derechos reservados.</p>
+        <p style="margin-top: 0.35rem; font-size: 0.8rem;">Instalaciones eléctricas en viviendas, cuadros de bombeo, porteros NFC y boletines CIE en Tenerife.</p>
+        <div class="legal-links">
+            <a href="aviso-legal.html">Aviso Legal</a>
+            <a href="aviso-legal.html#privacidad">Política de Privacidad</a>
+            <a href="aviso-legal.html#cookies">Política de Cookies</a>
+        </div>
+    </footer>
+
+    <!-- Script de control para los 3 carruseles de 5 fotos y marcador giratorio -->
+    <script>
+        function mostrarSpinner(imgElement, nombreArchivo, numeroTexto) {
+            const slide = imgElement.parentElement;
+            imgElement.style.display = 'none';
+            if (!slide.querySelector('.spinner-placeholder')) {
+                const loader = document.createElement('div');
+                loader.className = 'spinner-placeholder';
+                loader.style.display = 'flex';
+                loader.innerHTML = `
+                    <div class="spinner-ring"></div>
+                    <div class="spinner-label">${numeroTexto}</div>
+                    <div class="spinner-sub">Archivo: ${nombreArchivo}</div>
+                `;
+                slide.appendChild(loader);
+            }
+        }
+
+        const indicesCarrusel = [0, 0, 0];
+
+        function actualizarVistaCarrusel(idCarrusel) {
+            const contenedor = document.querySelector(`.carousel-container[data-carousel="${idCarrusel}"]`);
+            const slides = contenedor.querySelectorAll('.carousel-slide');
+            const dots = contenedor.querySelectorAll('.carousel-dot');
+            const counter = contenedor.querySelector('.slide-counter');
+            const actual = indicesCarrusel[idCarrusel];
+
+            slides.forEach((s, i) => s.classList.toggle('active', i === actual));
+            dots.forEach((d, i) => d.classList.toggle('active', i === actual));
+            counter.textContent = `${actual + 1} / ${slides.length}`;
+        }
+
+        function moverCarrusel(idCarrusel, direccion) {
+            const total = 5;
+            indicesCarrusel[idCarrusel] = (indicesCarrusel[idCarrusel] + direccion + total) % total;
+            actualizarVistaCarrusel(idCarrusel);
+        }
+
+        function irASlide(idCarrusel, indice) {
+            indicesCarrusel[idCarrusel] = indice;
+            actualizarVistaCarrusel(idCarrusel);
+        }
+
+        // Rotación automática cada 3.5 segundos
+        setInterval(() => {
+            moverCarrusel(0, 1);
+            moverCarrusel(1, 1);
+            moverCarrusel(2, 1);
+        }, 3500);
+    </script>
+
+</body>
+</html>
