@@ -1,249 +1,147 @@
+
+
+
+
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aviso Legal y Privacidad | Instalaciones Eléctricas Tenerife (IET)</title>
-    <meta name="robots" content="noindex, follow">
-    <link rel="icon" type="image/jpeg" href="logo-iet-icono.jpg">
+    <title>Aviso Legal y Privacidad | JBL TECH INTEGRACIONES SL</title>
     <style>
         :root {
-            --bg-dark: #0f172a;
-            --bg-card: #1e293b;
-            --accent-yellow: #facc15;
-            --accent-yellow-hover: #eab308;
-            --text-main: #f8fafc;
-            --text-muted: #94a3b8;
-            --border-color: #334155;
+            --brand-blue: #2c4390;
+            --brand-red: #c20e1a;
+            --text-main: #0f172a;
+            --text-muted: #475569;
+            --bg-soft: #f4f6fb;
+            --border-color: #dbe2ef;
         }
-
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
             font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-            scroll-behavior: smooth;
         }
-
         body {
-            background-color: var(--bg-dark);
+            background-color: #ffffff;
             color: var(--text-main);
             line-height: 1.7;
         }
-
         header {
-            background-color: rgba(15, 23, 42, 0.95);
-            border-bottom: 1px solid var(--border-color);
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            padding: 0.85rem 5%;
+            background-color: var(--brand-blue);
+            color: #ffffff;
+            padding: 1.25rem 5%;
+            border-bottom: 4px solid var(--brand-red);
             display: flex;
             justify-content: space-between;
             align-items: center;
-            backdrop-filter: blur(8px);
+            flex-wrap: wrap;
+            gap: 1rem;
         }
-
-        .logo {
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
-            text-decoration: none;
-            color: var(--text-main);
-        }
-
-        .logo img {
-            height: 44px;
-            width: auto;
-            display: block;
-            border-radius: 6px;
-        }
-
-        .logo-fallback {
-            background-color: var(--accent-yellow);
-            color: #0f172a;
-            font-weight: 900;
+        header h1 {
             font-size: 1.15rem;
-            padding: 0.35rem 0.65rem;
-            border-radius: 6px;
-            letter-spacing: 1px;
         }
-
-        .logo-text {
-            font-weight: 700;
-            font-size: 1.05rem;
-            line-height: 1.2;
-        }
-
-        .logo-text span {
-            display: block;
-            font-size: 0.75rem;
-            color: var(--accent-yellow);
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-        }
-
-        .btn-back {
-            background-color: var(--accent-yellow);
-            color: #0f172a;
+        header a {
+            color: #ffffff;
             text-decoration: none;
+            background-color: var(--brand-red);
+            padding: 0.45rem 1rem;
+            border-radius: 6px;
+            font-size: 0.88rem;
             font-weight: 700;
-            font-size: 0.9rem;
-            padding: 0.55rem 1.1rem;
-            border-radius: 8px;
-            transition: background-color 0.2s;
         }
-
-        .btn-back:hover {
-            background-color: var(--accent-yellow-hover);
-        }
-
         main {
-            max-width: 920px;
-            margin: 3rem auto;
+            max-width: 900px;
+            margin: 2.5rem auto;
             padding: 0 5%;
         }
-
-        .legal-box {
-            background-color: var(--bg-card);
+        .legal-card {
+            background-color: var(--bg-soft);
             border: 1px solid var(--border-color);
-            border-radius: 16px;
-            padding: 2.5rem;
+            border-left: 4px solid var(--brand-blue);
+            border-radius: 10px;
+            padding: 1.75rem;
             margin-bottom: 2rem;
         }
-
-        h1 {
-            font-size: 2rem;
-            color: var(--accent-yellow);
-            margin-bottom: 1rem;
-        }
-
         h2 {
-            font-size: 1.35rem;
-            color: var(--accent-yellow);
-            margin-top: 1.75rem;
-            margin-bottom: 0.75rem;
-            border-bottom: 1px solid var(--border-color);
+            color: var(--brand-blue);
+            font-size: 1.45rem;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid var(--border-color);
             padding-bottom: 0.4rem;
         }
-
-        p, li {
-            color: #cbd5e1;
-            font-size: 0.95rem;
-            margin-bottom: 0.85rem;
+        h3 {
+            color: var(--brand-red);
+            font-size: 1.05rem;
+            margin-top: 1.1rem;
+            margin-bottom: 0.4rem;
         }
-
+        p, li {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 0.65rem;
+        }
         ul {
             padding-left: 1.4rem;
             margin-bottom: 1rem;
         }
-
-        .data-list {
-            list-style: none;
-            padding-left: 0;
-            background-color: var(--bg-dark);
-            border: 1px solid var(--border-color);
-            border-radius: 10px;
-            padding: 1.25rem 1.5rem;
-        }
-
-        .data-list li {
-            margin-bottom: 0.5rem;
-        }
-
-        .data-list li strong {
+        strong {
             color: var(--text-main);
         }
-
-        a {
-            color: var(--accent-yellow);
-        }
-
         footer {
-            border-top: 1px solid var(--border-color);
-            padding: 2rem 5%;
+            background-color: var(--brand-blue);
+            color: #e2e8f0;
             text-align: center;
-            color: var(--text-muted);
+            padding: 1.75rem 5%;
             font-size: 0.85rem;
-        }
-
-        @media (max-width: 600px) {
-            .legal-box {
-                padding: 1.5rem;
-            }
-            h1 {
-                font-size: 1.6rem;
-            }
+            border-top: 4px solid var(--brand-red);
+            margin-top: 3rem;
         }
     </style>
 </head>
 <body>
 
     <header>
-        <a href="index.html" class="logo">
-            <img src="logo-iet-icono.jpg" alt="IET" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
-            <span class="logo-fallback" style="display:none;">IET</span>
-            <div class="logo-text">
-                Instalaciones Eléctricas
-                <span>Tenerife · IET</span>
-            </div>
-        </a>
-        <a href="index.html" class="btn-back">← Volver a la web</a>
+        <h1>JBL TECH INTEGRACIONES SL · Información Legal</h1>
+        <a href="index.html">← Volver a la página principal</a>
     </header>
 
     <main>
-        <!-- AVISO LEGAL -->
-        <section id="aviso" class="legal-box">
-            <h1>Aviso Legal</h1>
+        <div class="legal-card" id="aviso">
+            <h2>1. Aviso Legal e Información General (LSSI-CE)</h2>
             <p>En cumplimiento con el deber de información recogido en el artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y del Comercio Electrónico (LSSI-CE), se ponen a disposición de los usuarios los siguientes datos identificativos del titular del sitio web:</p>
-
-            <ul class="data-list">
-                <li><strong>Nombre Comercial:</strong> Instalaciones Eléctricas Tenerife (IET)</li>
-                <li><strong>Denominación Social:</strong> JBL TECH INTEGRACIONES SL</li>
-                <li><strong>Actividad Principal (CNAE 4321):</strong> Instalaciones eléctricas</li>
-                <li><strong>Responsable Técnico / Instalador Autorizado:</strong> Filemón Espinoza</li>
-                <li><strong>Domicilio Social:</strong> Calle José Fonspertius, 21 - 1º Izq., 38008 Santa Cruz de Tenerife, España</li>
-                <li><strong>Teléfono de Contacto:</strong> <a href="tel:+34624978227">+34 624 97 82 27</a></li>
-                <li><strong>Correo Electrónico:</strong> <a href="mailto:armandojarpa@gmail.com">armandojarpa@gmail.com</a></li>
-            </ul>
-
-            <h2>1. Objeto y Condiciones de Uso</h2>
-            <p>El presente sitio web tiene como finalidad ofrecer información sobre los servicios profesionales de instalaciones eléctricas en viviendas, cuadros de bombeo y grupos de presión, porteros automáticos y sistemas de control de acceso NFC, pequeñas automatizaciones y emisión de Certificados de Instalación Eléctrica (Boletines CIE) en la isla de Tenerife.</p>
-            <p>El acceso y navegación por esta web atribuye la condición de usuario e implica la aceptación plena de las disposiciones incluidas en este Aviso Legal.</p>
-
-            <h2>2. Propiedad Intelectual e Industrial</h2>
-            <p>Todos los contenidos del sitio web, incluyendo textos, fotografías de instalaciones, logotipos, diseño gráfico y código fuente, son titularidad de JBL TECH INTEGRACIONES SL o cuentan con autorización expresa para su uso, quedando prohibida su reproducción o distribución sin consentimiento previo.</p>
-        </section>
-
-        <!-- POLÍTICA DE PRIVACIDAD -->
-        <section id="privacidad" class="legal-box">
-            <h1>Política de Privacidad</h1>
-            <p>De conformidad con el Reglamento (UE) 2016/679 General de Protección de Datos (RGPD) y la Ley Orgánica 3/2018 (LOPDGDD), le informamos sobre el tratamiento de los datos personales que nos facilite al contactar por teléfono, WhatsApp o correo electrónico:</p>
-
-            <h2>1. Responsable del Tratamiento</h2>
-            <p><strong>JBL TECH INTEGRACIONES SL</strong>, con domicilio en Calle José Fonspertius, 21 - 1º Izq., 38008 Santa Cruz de Tenerife, y correo electrónico <a href="mailto:armandojarpa@gmail.com">armandojarpa@gmail.com</a>.</p>
-
-            <h2>2. Finalidad y Legitimación</h2>
             <ul>
-                <li><strong>Finalidad:</strong> Atender consultas técnicas, elaborar presupuestos de instalaciones eléctricas o boletines CIE y gestionar la prestación de los servicios solicitados.</li>
-                <li><strong>Base jurídica:</strong> Consentimiento del interesado al contactar voluntariamente y aplicación de medidas precontractuales o ejecución de un servicio (art. 6.1.a y 6.1.b RGPD).</li>
+                <li><strong>Denominación Social:</strong> JBL TECH INTEGRACIONES SL</li>
+                <li><strong>Nombre Comercial:</strong> JBL Instalaciones Eléctricas &amp; Integraciones Domóticas</li>
+                <li><strong>NIF:</strong> B19998004</li>
+                <li><strong>Domicilio Fiscal:</strong> José Fonspertius N21 1º IZQ, 38008 Santa Cruz de Tenerife, Santa Cruz de Tenerife, España</li>
+                <li><strong>Teléfono de contacto:</strong> +34 624 97 82 27</li>
+                <li><strong>Correo electrónico:</strong> integracionesjbl@outlook.es</li>
+                <li><strong>Actividad:</strong> Instalaciones eléctricas en baja tensión, cuadros de control de bombeo, integraciones domóticas, porteros automáticos y emisión de Certificados de Instalación Eléctrica (CIE).</li>
             </ul>
+            <p>El acceso y uso de este sitio web atribuye la condición de usuario e implica la aceptación plena de las presentes condiciones generales de uso.</p>
+        </div>
 
-            <h2>3. Conservación y Derechos</h2>
-            <p>Los datos se conservarán únicamente durante el tiempo necesario para atender su solicitud y cumplir las obligaciones legales y fiscales aplicables. Puede ejercer sus derechos de acceso, rectificación, supresión y oposición enviando un correo electrónico a <a href="mailto:armandojarpa@gmail.com">armandojarpa@gmail.com</a>.</p>
-        </section>
+        <div class="legal-card" id="privacidad">
+            <h2>2. Política de Privacidad y Protección de Datos (RGPD)</h2>
+            <p>De conformidad con el Reglamento (UE) 2016/679 General de Protección de Datos (RGPD) y la Ley Orgánica 3/2018 de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD), le informamos de que los datos personales facilitados voluntariamente a través de correo electrónico, llamada telefónica o mensajería instantánea (WhatsApp) serán tratados por <strong>JBL TECH INTEGRACIONES SL</strong> (NIF: B19998004).</p>
+            <h3>Finalidad y Legitimación</h3>
+            <p>Los datos recabados se utilizarán exclusivamente para atender consultas técnicas, elaborar presupuestos sin compromiso y gestionar la prestación de servicios eléctricos o emisión de boletines CIE solicitados por el interesado (art. 6.1.b RGPD).</p>
+            <h3>Conservación y Derechos</h3>
+            <p>Los datos se conservarán durante el tiempo necesario para cumplir con la finalidad solicitada y las obligaciones legales aplicables en materia fiscal y técnica. Puede ejercer sus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad dirigiendo una solicitud escrita a <strong>integracionesjbl@outlook.es</strong> o a la dirección postal indicada en el Aviso Legal.</p>
+        </div>
 
-        <!-- POLÍTICA DE COOKIES -->
-        <section id="cookies" class="legal-box">
-            <h1>Política de Cookies</h1>
-            <p>Este sitio web es una página informativa estática que <strong>no utiliza cookies publicitarias ni de seguimiento comercial</strong> propias.</p>
-            <p>Únicamente pueden emplearse recursos técnicos estrictamente necesarios para la correcta visualización de la página o enlaces externos iniciados voluntariamente por el usuario (como la apertura de conversación en WhatsApp o llamadas telefónicas).</p>
-        </section>
+        <div class="legal-card" id="cookies">
+            <h2>3. Política de Cookies</h2>
+            <p>Este sitio web tiene carácter meramente informativo y de contacto directo. <strong>No utiliza cookies publicitarias, de seguimiento ni herramientas de analítica de terceros</strong> que recopilen datos personales de navegación de los usuarios.</p>
+            <p>Únicamente pueden emplearse cookies técnicas estrictamente necesarias para el correcto funcionamiento y seguridad del servidor de alojamiento.</p>
+        </div>
     </main>
 
     <footer>
-        <p>© 2026 JBL TECH INTEGRACIONES SL · Instalaciones Eléctricas Tenerife (IET)</p>
+        © 2026 JBL TECH INTEGRACIONES SL · NIF: B19998004 · Santa Cruz de Tenerife, España
     </footer>
 
 </body>
