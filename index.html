@@ -3,6 +3,9 @@
 
 
 
+
+
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -549,6 +552,159 @@
             border-top: 1px solid var(--border-color);
         }
 
+        /* Galería General de Obras (TRABAJO_1.jpg a TRABAJO_26.jpg) */
+        .works-mosaic-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 1.25rem;
+        }
+
+        .work-photo-card {
+            position: relative;
+            background-color: var(--bg-soft);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            overflow: hidden;
+            aspect-ratio: 4 / 3;
+            cursor: pointer;
+            transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+            box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+        }
+
+        .work-photo-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--brand-red);
+            box-shadow: 0 10px 24px rgba(44, 67, 144, 0.16);
+        }
+
+        .work-photo-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+
+        .work-photo-card:hover img {
+            transform: scale(1.04);
+        }
+
+        .work-photo-badge {
+            position: absolute;
+            bottom: 10px;
+            left: 10px;
+            background-color: rgba(44, 67, 144, 0.92);
+            color: #ffffff;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 0.25rem 0.65rem;
+            border-radius: 6px;
+            z-index: 2;
+        }
+
+        .work-photo-missing {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #eef2fa 0%, #e2e8f0 100%);
+            color: var(--brand-blue);
+            text-align: center;
+            padding: 1rem;
+            font-size: 0.85rem;
+            font-weight: 700;
+        }
+
+        .work-photo-missing span {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            font-weight: 500;
+            margin-top: 0.25rem;
+        }
+
+        /* Visor Ampliado (Lightbox) */
+        .lightbox-modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background-color: rgba(15, 23, 42, 0.94);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+        }
+
+        .lightbox-modal.open {
+            display: flex;
+        }
+
+        .lightbox-content {
+            position: relative;
+            max-width: 95vw;
+            max-height: 90vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .lightbox-content img {
+            max-width: 100%;
+            max-height: 82vh;
+            border-radius: 10px;
+            border: 2px solid #ffffff;
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.5);
+            object-fit: contain;
+        }
+
+        .lightbox-caption {
+            color: #ffffff;
+            font-weight: 700;
+            margin-top: 0.75rem;
+            font-size: 0.95rem;
+        }
+
+        .lightbox-close {
+            position: fixed;
+            top: 20px;
+            right: 25px;
+            background-color: var(--brand-red);
+            color: #ffffff;
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            font-size: 1.3rem;
+            font-weight: bold;
+            cursor: pointer;
+            z-index: 2010;
+        }
+
+        .lightbox-nav {
+            position: fixed;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: rgba(44, 67, 144, 0.9);
+            color: #ffffff;
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            font-size: 1.4rem;
+            font-weight: bold;
+            cursor: pointer;
+            z-index: 2010;
+        }
+
+        .lightbox-nav:hover, .lightbox-close:hover {
+            background-color: var(--brand-red);
+        }
+
+        .lightbox-prev { left: 20px; }
+        .lightbox-next { right: 20px; }
+
         /* Zonas y Contacto */
         .contact-container {
             display: grid;
@@ -707,6 +863,7 @@
             <a href="#comunidades">Comunidades y Domótica</a>
             <a href="#garantias">Garantías</a>
             <a href="#trabajos">Trabajos</a>
+            <a href="#galeria-obras">Galería de Obras</a>
             <a href="#contacto">Contacto</a>
         </nav>
     </header>
@@ -825,12 +982,12 @@
     <!-- Sección 4: Trabajos Realizados (3 Carruseles Automáticos de 5 Imágenes JPG cada uno) -->
     <section id="trabajos">
         <div class="section-title">
-            <h2>Trabajos y Montajes</h2>
+            <h2>Especialidades en Imagen</h2>
             <p>Galería rotativa de cuadros de control, sistemas de acceso e instalaciones eléctricas en Tenerife (5 fotos por categoría).</p>
         </div>
 
         <div class="gallery-grid">
-            <!-- CARRUSEL 1: BOMBEO (bombeo1.jpg a bombeo5.jpg) -->
+            <!-- CARRUSEL 1: BOMBEO -->
             <div class="gallery-item">
                 <div class="carousel-container" data-carousel="0">
                     <span class="slide-counter">1 / 5</span>
@@ -864,7 +1021,7 @@
                 <div class="gallery-caption">Cuadro de control y maniobra para grupo de presión de agua en edificio</div>
             </div>
 
-            <!-- CARRUSEL 2: PORTEROS Y NFC (portero1.jpg a portero5.jpg) -->
+            <!-- CARRUSEL 2: PORTEROS Y NFC -->
             <div class="gallery-item">
                 <div class="carousel-container" data-carousel="1">
                     <span class="slide-counter">1 / 5</span>
@@ -898,7 +1055,7 @@
                 <div class="gallery-caption">Instalación de portero automático y control de acceso por proximidad NFC</div>
             </div>
 
-            <!-- CARRUSEL 3: VIVIENDAS Y DOMÓTICA (vivienda1.jpg a vivienda5.jpg) -->
+            <!-- CARRUSEL 3: VIVIENDAS Y DOMÓTICA -->
             <div class="gallery-item">
                 <div class="carousel-container" data-carousel="2">
                     <span class="slide-counter">1 / 5</span>
@@ -933,6 +1090,27 @@
             </div>
         </div>
     </section>
+
+    <!-- Sección 4B: Galería Completa de Obras Realizadas (TRABAJO_1.jpg a TRABAJO_26.jpg) -->
+    <section id="galeria-obras">
+        <div class="section-title">
+            <h2>Galería de Obras Realizadas</h2>
+            <p>Muestra completa de instalaciones eléctricas, cuadros de mando, centralizaciones e iluminación LED en Tenerife. Haz clic en cualquier foto para ampliarla.</p>
+        </div>
+
+        <div class="works-mosaic-grid" id="contenedor-trabajos-26"></div>
+    </section>
+
+    <!-- Visor Ampliado para la Galería -->
+    <div class="lightbox-modal" id="lightbox-obras" onclick="cerrarLightbox(event)">
+        <button class="lightbox-close" onclick="cerrarLightboxDirecto()" aria-label="Cerrar">✕</button>
+        <button class="lightbox-nav lightbox-prev" onclick="cambiarFotoLightbox(-1, event)" aria-label="Anterior">‹</button>
+        <div class="lightbox-content" onclick="event.stopPropagation()">
+            <img id="lightbox-img" src="" alt="Obra realizada JBL">
+            <div class="lightbox-caption" id="lightbox-texto"></div>
+        </div>
+        <button class="lightbox-nav lightbox-next" onclick="cambiarFotoLightbox(1, event)" aria-label="Siguiente">›</button>
+    </div>
 
     <!-- Sección 5: Zonas y Contacto -->
     <section id="contacto">
@@ -1022,7 +1200,7 @@
         </div>
     </footer>
 
-    <!-- Script de control para los 3 carruseles de 5 fotos y marcador giratorio -->
+    <!-- Script de control para carruseles y galería TRABAJO_1.jpg a TRABAJO_26.jpg -->
     <script>
         function mostrarSpinner(imgElement, nombreArchivo, numeroTexto) {
             const slide = imgElement.parentElement;
@@ -1065,12 +1243,84 @@
             actualizarVistaCarrusel(idCarrusel);
         }
 
-        // Rotación automática cada 3.5 segundos
         setInterval(() => {
             moverCarrusel(0, 1);
             moverCarrusel(1, 1);
             moverCarrusel(2, 1);
         }, 3500);
+
+        // Generación automática de TRABAJO_1.jpg hasta TRABAJO_26.jpg
+        const TOTAL_TRABAJOS = 26;
+        let fotoActualLightbox = 1;
+
+        function cargarGaleriaTrabajos() {
+            const grid = document.getElementById('contenedor-trabajos-26');
+            if (!grid) return;
+
+            for (let i = 1; i <= TOTAL_TRABAJOS; i++) {
+                const nombreArchivo = `TRABAJO_${i}.jpg`;
+                const card = document.createElement('div');
+                card.className = 'work-photo-card';
+                card.onclick = () => abrirLightbox(i);
+
+                card.innerHTML = `
+                    <span class="work-photo-badge">Obra #${i}</span>
+                    <img src="${nombreArchivo}" alt="Instalación eléctrica JBL - Trabajo ${i}" loading="lazy"
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'; cardSinFoto(this.parentElement);">
+                    <div class="work-photo-missing" style="display:none;">
+                        📷 Espacio #${i}
+                        <span>Pendiente: ${nombreArchivo}</span>
+                    </div>
+                `;
+                grid.appendChild(card);
+            }
+        }
+
+        function cardSinFoto(cardElement) {
+            cardElement.onclick = null;
+            cardElement.style.cursor = 'default';
+        }
+
+        function abrirLightbox(numero) {
+            fotoActualLightbox = numero;
+            actualizarLightbox();
+            document.getElementById('lightbox-obras').classList.add('open');
+        }
+
+        function actualizarLightbox() {
+            const img = document.getElementById('lightbox-img');
+            const texto = document.getElementById('lightbox-texto');
+            img.src = `TRABAJO_${fotoActualLightbox}.jpg`;
+            texto.textContent = `JBL Instalaciones Eléctricas & Domótica · Obra #${fotoActualLightbox} de ${TOTAL_TRABAJOS}`;
+        }
+
+        function cambiarFotoLightbox(direccion, event) {
+            if (event) event.stopPropagation();
+            fotoActualLightbox += direccion;
+            if (fotoActualLightbox < 1) fotoActualLightbox = TOTAL_TRABAJOS;
+            if (fotoActualLightbox > TOTAL_TRABAJOS) fotoActualLightbox = 1;
+            actualizarLightbox();
+        }
+
+        function cerrarLightbox(event) {
+            if (event.target.id === 'lightbox-obras') {
+                cerrarLightboxDirecto();
+            }
+        }
+
+        function cerrarLightboxDirecto() {
+            document.getElementById('lightbox-obras').classList.remove('open');
+        }
+
+        document.addEventListener('keydown', (e) => {
+            const modal = document.getElementById('lightbox-obras');
+            if (!modal || !modal.classList.contains('open')) return;
+            if (e.key === 'Escape') cerrarLightboxDirecto();
+            if (e.key === 'ArrowLeft') cambiarFotoLightbox(-1);
+            if (e.key === 'ArrowRight') cambiarFotoLightbox(1);
+        });
+
+        cargarGaleriaTrabajos();
     </script>
 
 </body>
