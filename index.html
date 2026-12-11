@@ -1,24 +1,31 @@
+
+
+
+
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Instalaciones Eléctricas Tenerife (IET) | Viviendas, Bombeo, Porteros NFC y Boletines</title>
-    <meta name="description" content="Instalaciones Eléctricas Tenerife (IET) - JBL TECH INTEGRACIONES SL. Instalaciones eléctricas en viviendas, cuadros de control de bombas de presión (4-8 pisos), porteros automáticos y NFC, pequeñas automatizaciones y boletines CIE en Tenerife.">
-    <meta name="keywords" content="electricista Tenerife, instalaciones eléctricas viviendas Tenerife, cuadros bombeo agua Tenerife, porteros NFC Tenerife, boletín eléctrico CIE Tenerife, JBL Tech Integraciones SL, Filemón Espinoza">
+    <title>JBL Instalaciones Eléctricas & Integraciones Domóticas | Tenerife</title>
+    <meta name="description" content="JBL TECH INTEGRACIONES SL - Instalaciones eléctricas en viviendas, cuadros de control de bombas de presión (4-8 pisos), porteros automáticos y NFC, integraciones domóticas y boletines CIE en Tenerife.">
+    <meta name="keywords" content="electricista Tenerife, JBL Instalaciones Eléctricas, integraciones domóticas Tenerife, cuadros bombeo agua Tenerife, porteros NFC Tenerife, boletín eléctrico CIE Tenerife, JBL Tech Integraciones SL, Filemón Espinoza">
     <link rel="icon" type="image/jpeg" href="logo-iet-icono.jpg">
     <style>
         :root {
-            --bg-dark: #0f172a;
-            --bg-card: #1e293b;
-            --bg-card-hover: #273549;
-            --accent-yellow: #facc15;
-            --accent-yellow-hover: #eab308;
+            --bg-light: #ffffff;
+            --bg-soft: #f4f6fb;
+            --bg-card: #ffffff;
+            --brand-blue: #2c4390;
+            --brand-blue-dark: #1d2e66;
+            --brand-red: #c20e1a;
+            --brand-red-hover: #a00b15;
             --whatsapp-green: #22c55e;
             --whatsapp-hover: #16a34a;
-            --text-main: #f8fafc;
-            --text-muted: #94a3b8;
-            --border-color: #334155;
+            --text-main: #0f172a;
+            --text-muted: #475569;
+            --border-color: #dbe2ef;
         }
 
         * {
@@ -30,15 +37,15 @@
         }
 
         body {
-            background-color: var(--bg-dark);
+            background-color: var(--bg-light);
             color: var(--text-main);
             line-height: 1.6;
         }
 
         /* Navegación */
         header {
-            background-color: rgba(15, 23, 42, 0.95);
-            border-bottom: 1px solid var(--border-color);
+            background-color: rgba(255, 255, 255, 0.97);
+            border-bottom: 2px solid var(--brand-blue);
             position: sticky;
             top: 0;
             z-index: 1000;
@@ -47,6 +54,7 @@
             justify-content: space-between;
             align-items: center;
             backdrop-filter: blur(8px);
+            box-shadow: 0 2px 10px rgba(44, 67, 144, 0.08);
         }
 
         .logo {
@@ -58,33 +66,35 @@
         }
 
         .logo img {
-            height: 44px;
+            height: 46px;
             width: auto;
             display: block;
             border-radius: 6px;
         }
 
         .logo-fallback {
-            background-color: var(--accent-yellow);
-            color: #0f172a;
+            background-color: var(--brand-blue);
+            color: #ffffff;
+            border: 2px solid var(--brand-red);
             font-weight: 900;
             font-size: 1.15rem;
-            padding: 0.35rem 0.65rem;
+            padding: 0.3rem 0.65rem;
             border-radius: 6px;
             letter-spacing: 1px;
         }
 
         .logo-text {
-            font-weight: 700;
+            font-weight: 800;
             font-size: 1.05rem;
             line-height: 1.2;
+            color: var(--brand-blue);
         }
 
         .logo-text span {
             display: block;
             font-size: 0.75rem;
-            color: var(--accent-yellow);
-            font-weight: 600;
+            color: var(--brand-red);
+            font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 0.5px;
         }
@@ -95,23 +105,23 @@
         }
 
         nav a {
-            color: var(--text-muted);
+            color: var(--text-main);
             text-decoration: none;
-            font-weight: 500;
+            font-weight: 600;
             font-size: 0.92rem;
             transition: color 0.2s;
         }
 
         nav a:hover {
-            color: var(--accent-yellow);
+            color: var(--brand-red);
         }
 
         /* Hero / Portada */
         .hero {
             padding: 4rem 5% 4.5rem;
             text-align: center;
-            background: radial-gradient(circle at top center, #1e293b 0%, #0f172a 75%);
-            border-bottom: 1px solid var(--border-color);
+            background: linear-gradient(180deg, #ffffff 0%, #eef2fa 100%);
+            border-bottom: 3px solid var(--brand-red);
         }
 
         .hero-logo-box {
@@ -125,37 +135,39 @@
             display: block;
             margin: 0 auto;
             border-radius: 14px;
-            border: 1px solid rgba(250, 204, 21, 0.25);
+            box-shadow: 0 10px 25px rgba(44, 67, 144, 0.15);
+            border: 2px solid var(--brand-blue);
         }
 
         .hero-tag {
             display: inline-block;
-            background-color: rgba(250, 204, 21, 0.14);
-            color: var(--accent-yellow);
-            border: 1px solid rgba(250, 204, 21, 0.35);
+            background-color: rgba(44, 67, 144, 0.1);
+            color: var(--brand-blue);
+            border: 1px solid rgba(44, 67, 144, 0.3);
             padding: 0.35rem 1rem;
             border-radius: 999px;
             font-size: 0.85rem;
-            font-weight: 600;
+            font-weight: 700;
             margin-bottom: 1.25rem;
         }
 
         .hero h1 {
             font-size: clamp(1.85rem, 4.2vw, 2.9rem);
             font-weight: 800;
-            max-width: 900px;
+            max-width: 920px;
             margin: 0 auto 1.25rem;
             line-height: 1.18;
+            color: var(--brand-blue);
         }
 
         .hero h1 span {
-            color: var(--accent-yellow);
+            color: var(--brand-red);
         }
 
         .hero p {
-            color: #cbd5e1;
+            color: var(--text-muted);
             font-size: 1.08rem;
-            max-width: 720px;
+            max-width: 730px;
             margin: 0 auto 2.25rem;
         }
 
@@ -176,7 +188,7 @@
             font-weight: 700;
             font-size: 1rem;
             text-decoration: none;
-            transition: transform 0.15s, background-color 0.2s;
+            transition: transform 0.15s, background-color 0.2s, box-shadow 0.2s;
             cursor: pointer;
             border: none;
         }
@@ -188,6 +200,7 @@
         .btn-whatsapp {
             background-color: var(--whatsapp-green);
             color: #ffffff;
+            box-shadow: 0 4px 12px rgba(34, 197, 94, 0.25);
         }
 
         .btn-whatsapp:hover {
@@ -195,12 +208,13 @@
         }
 
         .btn-call {
-            background-color: var(--accent-yellow);
-            color: #0f172a;
+            background-color: var(--brand-red);
+            color: #ffffff;
+            box-shadow: 0 4px 12px rgba(194, 14, 26, 0.25);
         }
 
         .btn-call:hover {
-            background-color: var(--accent-yellow-hover);
+            background-color: var(--brand-red-hover);
         }
 
         /* Secciones Generales */
@@ -218,6 +232,8 @@
         .section-title h2 {
             font-size: 2rem;
             margin-bottom: 0.5rem;
+            color: var(--brand-blue);
+            font-weight: 800;
         }
 
         .section-title p {
@@ -226,7 +242,7 @@
             margin: 0 auto;
         }
 
-        /* Grid de 4 Servicios Principales */
+        /* Grid de Servicios Principales */
         .services-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -236,26 +252,28 @@
         .card {
             background-color: var(--bg-card);
             border: 1px solid var(--border-color);
+            border-top: 4px solid var(--brand-blue);
             border-radius: 12px;
             padding: 1.75rem;
-            transition: background-color 0.2s, border-color 0.2s, transform 0.2s;
+            transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
             display: flex;
             flex-direction: column;
+            box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04);
         }
 
         .card:hover {
-            background-color: var(--bg-card-hover);
-            border-color: var(--accent-yellow);
+            border-top-color: var(--brand-red);
             transform: translateY(-3px);
+            box-shadow: 0 10px 24px rgba(44, 67, 144, 0.12);
         }
 
         .card-badge {
             align-self: flex-start;
-            background-color: rgba(250, 204, 21, 0.12);
-            color: var(--accent-yellow);
+            background-color: rgba(194, 14, 26, 0.09);
+            color: var(--brand-red);
             font-size: 0.75rem;
             font-weight: 700;
-            padding: 0.2rem 0.6rem;
+            padding: 0.22rem 0.65rem;
             border-radius: 4px;
             margin-bottom: 0.85rem;
             text-transform: uppercase;
@@ -265,7 +283,7 @@
         .card h3 {
             font-size: 1.22rem;
             margin-bottom: 0.75rem;
-            color: var(--text-main);
+            color: var(--brand-blue);
         }
 
         .card p {
@@ -273,31 +291,38 @@
             font-size: 0.94rem;
         }
 
-        /* Franja Destacada: Comunidades, Bombeo y Edificios */
+        /* Franja Destacada: Comunidades, Bombeo y Domótica */
         .building-highlight {
-            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
-            border: 1px solid var(--accent-yellow);
+            background-color: var(--brand-blue);
+            color: #ffffff;
+            border: 2px solid var(--brand-red);
             border-radius: 16px;
             padding: 2.5rem;
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
             gap: 2rem;
             align-items: center;
+            box-shadow: 0 12px 30px rgba(44, 67, 144, 0.2);
+        }
+
+        .building-highlight .card-badge {
+            background-color: var(--brand-red);
+            color: #ffffff;
         }
 
         .building-highlight h3 {
             font-size: 1.65rem;
-            color: var(--text-main);
+            color: #ffffff;
             margin-bottom: 0.75rem;
             line-height: 1.25;
         }
 
         .building-highlight h3 span {
-            color: var(--accent-yellow);
+            color: #fca5a5;
         }
 
         .building-highlight p {
-            color: var(--text-muted);
+            color: #e2e8f0;
             font-size: 0.96rem;
             margin-bottom: 1rem;
         }
@@ -310,16 +335,16 @@
         }
 
         .building-list li {
-            background-color: rgba(15, 23, 42, 0.7);
-            border: 1px solid var(--border-color);
+            background-color: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
             padding: 0.9rem 1.1rem;
             border-radius: 10px;
             font-size: 0.92rem;
-            color: #e2e8f0;
+            color: #f8fafc;
         }
 
         .building-list li strong {
-            color: var(--accent-yellow);
+            color: #ffffff;
             display: block;
             margin-bottom: 0.2rem;
             font-size: 0.98rem;
@@ -327,7 +352,7 @@
 
         /* Garantías / Ventajas */
         .features-box {
-            background-color: var(--bg-card);
+            background-color: var(--bg-soft);
             border: 1px solid var(--border-color);
             border-radius: 16px;
             padding: 2.25rem;
@@ -337,9 +362,10 @@
         }
 
         .feature-item h4 {
-            color: var(--accent-yellow);
+            color: var(--brand-blue);
             font-size: 1.08rem;
             margin-bottom: 0.4rem;
+            font-weight: 700;
         }
 
         .feature-item p {
@@ -359,21 +385,23 @@
             border: 1px solid var(--border-color);
             border-radius: 12px;
             overflow: hidden;
-            transition: transform 0.2s, border-color 0.2s;
+            transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
             display: flex;
             flex-direction: column;
+            box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
         }
 
         .gallery-item:hover {
             transform: translateY(-4px);
-            border-color: var(--accent-yellow);
+            border-color: var(--brand-blue);
+            box-shadow: 0 10px 24px rgba(44, 67, 144, 0.14);
         }
 
         .carousel-container {
             position: relative;
             height: 240px;
             width: 100%;
-            background-color: #0b1120;
+            background-color: var(--brand-blue-dark);
             overflow: hidden;
         }
 
@@ -408,8 +436,8 @@
             justify-content: center;
             width: 100%;
             height: 100%;
-            background: radial-gradient(circle, #1e293b 0%, #0f172a 100%);
-            color: #f8fafc;
+            background: radial-gradient(circle, var(--brand-blue) 0%, var(--brand-blue-dark) 100%);
+            color: #ffffff;
             text-align: center;
             padding: 1rem;
         }
@@ -417,9 +445,9 @@
         .spinner-ring {
             width: 44px;
             height: 44px;
-            border: 4px solid rgba(255, 255, 255, 0.18);
+            border: 4px solid rgba(255, 255, 255, 0.22);
             border-top-color: #ffffff;
-            border-right-color: var(--accent-yellow);
+            border-right-color: var(--brand-red);
             border-radius: 50%;
             animation: spinLoader 1s linear infinite;
             margin-bottom: 0.75rem;
@@ -438,7 +466,7 @@
 
         .spinner-sub {
             font-size: 0.75rem;
-            color: var(--text-muted);
+            color: #cbd5e1;
             margin-top: 0.2rem;
         }
 
@@ -447,9 +475,9 @@
             position: absolute;
             top: 10px;
             right: 10px;
-            background-color: rgba(15, 23, 42, 0.82);
-            color: var(--accent-yellow);
-            border: 1px solid rgba(250, 204, 21, 0.35);
+            background-color: rgba(44, 67, 144, 0.9);
+            color: #ffffff;
+            border: 1px solid rgba(255, 255, 255, 0.35);
             font-size: 0.75rem;
             font-weight: 700;
             padding: 0.2rem 0.55rem;
@@ -462,9 +490,9 @@
             position: absolute;
             top: 50%;
             transform: translateY(-50%);
-            background-color: rgba(15, 23, 42, 0.75);
+            background-color: rgba(44, 67, 144, 0.85);
             color: #ffffff;
-            border: 1px solid rgba(255, 255, 255, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.3);
             width: 32px;
             height: 32px;
             border-radius: 50%;
@@ -475,12 +503,11 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            transition: background-color 0.2s, color 0.2s;
+            transition: background-color 0.2s;
         }
 
         .carousel-btn:hover {
-            background-color: var(--accent-yellow);
-            color: #0f172a;
+            background-color: var(--brand-red);
         }
 
         .carousel-btn.prev { left: 8px; }
@@ -495,7 +522,7 @@
             display: flex;
             gap: 6px;
             z-index: 6;
-            background-color: rgba(15, 23, 42, 0.65);
+            background-color: rgba(44, 67, 144, 0.75);
             padding: 4px 8px;
             border-radius: 999px;
         }
@@ -504,21 +531,22 @@
             width: 8px;
             height: 8px;
             border-radius: 50%;
-            background-color: rgba(255, 255, 255, 0.4);
+            background-color: rgba(255, 255, 255, 0.45);
             cursor: pointer;
             transition: background-color 0.2s, transform 0.2s;
         }
 
         .carousel-dot.active {
-            background-color: var(--accent-yellow);
+            background-color: var(--brand-red);
             transform: scale(1.25);
         }
 
         .gallery-caption {
             padding: 1.15rem;
             font-size: 0.94rem;
-            color: var(--text-main);
-            font-weight: 500;
+            color: var(--brand-blue);
+            font-weight: 600;
+            border-top: 1px solid var(--border-color);
         }
 
         /* Zonas y Contacto */
@@ -526,10 +554,15 @@
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
             gap: 2.5rem;
-            background-color: var(--bg-card);
+            background-color: var(--bg-soft);
             border: 1px solid var(--border-color);
+            border-top: 4px solid var(--brand-blue);
             border-radius: 16px;
             padding: 2.5rem;
+        }
+
+        .contact-container h3 {
+            color: var(--brand-blue);
         }
 
         .zones-list {
@@ -541,28 +574,30 @@
         }
 
         .zone-pill {
-            background-color: var(--bg-dark);
+            background-color: #ffffff;
             border: 1px solid var(--border-color);
             padding: 0.35rem 0.75rem;
             border-radius: 6px;
             font-size: 0.85rem;
-            color: var(--text-muted);
+            color: var(--text-main);
+            font-weight: 500;
         }
 
         .contact-card-item {
-            background-color: var(--bg-dark);
+            background-color: #ffffff;
             border: 1px solid var(--border-color);
+            border-left: 4px solid var(--brand-red);
             border-radius: 10px;
-            padding: 0.95rem 1.25rem;
+            padding: 0.9rem 1.2rem;
             margin-bottom: 0.85rem;
         }
 
         .contact-card-item span {
             display: block;
-            font-size: 0.78rem;
+            font-size: 0.76rem;
             text-transform: uppercase;
             letter-spacing: 0.5px;
-            color: var(--accent-yellow);
+            color: var(--brand-blue);
             font-weight: 700;
             margin-bottom: 0.2rem;
         }
@@ -570,14 +605,14 @@
         .contact-card-item a,
         .contact-card-item p {
             color: var(--text-main);
-            font-size: 1.02rem;
+            font-size: 1rem;
             font-weight: 600;
             text-decoration: none;
             margin: 0;
         }
 
         .contact-card-item a:hover {
-            color: var(--accent-yellow);
+            color: var(--brand-red);
         }
 
         /* Botón Flotante WhatsApp */
@@ -591,7 +626,7 @@
             border-radius: 50px;
             font-weight: 700;
             text-decoration: none;
-            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
             display: flex;
             align-items: center;
             gap: 0.5rem;
@@ -606,19 +641,20 @@
 
         /* Footer */
         footer {
-            border-top: 1px solid var(--border-color);
+            background-color: var(--brand-blue);
+            color: #e2e8f0;
+            border-top: 4px solid var(--brand-red);
             padding: 2.5rem 5%;
             text-align: center;
-            color: var(--text-muted);
             font-size: 0.88rem;
             margin-top: 2rem;
         }
 
         footer .brand-footer {
-            color: var(--text-main);
-            font-weight: 700;
+            color: #ffffff;
+            font-weight: 800;
             margin-bottom: 0.35rem;
-            font-size: 0.98rem;
+            font-size: 1.02rem;
         }
 
         .legal-links {
@@ -630,14 +666,14 @@
         }
 
         .legal-links a {
-            color: var(--accent-yellow);
-            text-decoration: none;
+            color: #ffffff;
+            text-decoration: underline;
             font-size: 0.85rem;
-            font-weight: 500;
+            font-weight: 600;
         }
 
         .legal-links a:hover {
-            text-decoration: underline;
+            color: #fca5a5;
         }
 
         /* Responsive */
@@ -659,16 +695,16 @@
     <!-- Cabecera -->
     <header>
         <a href="#" class="logo">
-            <img src="logo-iet-icono.jpg" alt="IET" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
-            <span class="logo-fallback" style="display:none;">IET</span>
+            <img src="logo-iet-icono.jpg" alt="JBL" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+            <span class="logo-fallback" style="display:none;">JBL</span>
             <div class="logo-text">
-                Instalaciones Eléctricas
-                <span>Tenerife · IET</span>
+                JBL Instalaciones Eléctricas
+                <span>&amp; Integraciones Domóticas</span>
             </div>
         </a>
         <nav>
             <a href="#servicios">Servicios</a>
-            <a href="#comunidades">Comunidades y Bombeo</a>
+            <a href="#comunidades">Comunidades y Domótica</a>
             <a href="#garantias">Garantías</a>
             <a href="#trabajos">Trabajos</a>
             <a href="#contacto">Contacto</a>
@@ -678,18 +714,18 @@
     <!-- Portada / Hero -->
     <div class="hero">
         <div class="hero-logo-box">
-            <img src="logo-iet-completo.jpg" alt="Logotipo Instalaciones Eléctricas Tenerife IET" onerror="this.style.display='none';">
+            <img src="logo-iet-completo.jpg" alt="Logotipo JBL Instalaciones Eléctricas & Integraciones Domóticas" onerror="this.style.display='none';">
         </div>
-        <div class="hero-tag">⚡ Instalador Autorizado en Tenerife · Viviendas y Comunidades</div>
-	<h1>
-	    Instalaciones Eléctricas<br>
-	    <span>Control de Bombas de Presión</span><br>
-	    Porteros NFC y Boletines (CIE)
-	</h1>
-        <p>Soluciones eléctricas seguras y pequeñas automatizaciones para viviendas particulares, edificios de 4 a 8 plantas y cuartos de grupos de presión en toda la isla.</p>
+        <div class="hero-tag">⚡ Instalador Autorizado en Tenerife · Viviendas, Comunidades y Domótica</div>
+        <h1>
+            Instalaciones Eléctricas<br>
+            <span>Integraciones Domóticas y Bombeo</span><br>
+            Porteros NFC y Boletines (CIE)
+        </h1>
+        <p>Soluciones eléctricas seguras, domótica y sistemas de control para viviendas particulares, edificios de 4 a 8 plantas y cuartos de grupos de presión en toda Tenerife.</p>
         
         <div class="cta-group">
-            <a href="https://wa.me/34624978227?text=Hola%20Filem%C3%B3n,%20vi%20la%20web%20de%20Instalaciones%20El%C3%A9ctricas%20Tenerife%20(IET)%20y%20me%20gustar%C3%ADa%20pedir%20presupuesto." target="_blank" rel="noopener" class="btn btn-whatsapp">
+            <a href="https://wa.me/34624978227?text=Hola%20Filem%C3%B3n,%20vi%20la%20web%20de%20JBL%20Instalaciones%20El%C3%A9ctricas%20y%20me%20gustar%C3%ADa%20pedir%20presupuesto." target="_blank" rel="noopener" class="btn btn-whatsapp">
                 💬 Presupuesto por WhatsApp
             </a>
             <a href="tel:+34624978227" class="btn btn-call">
@@ -719,9 +755,9 @@
             </div>
 
             <div class="card">
-                <span class="card-badge">Control de Accesos</span>
-                <h3>Porteros Automáticos y Sistemas NFC</h3>
-                <p>Instalación y sustitución de porteros convencionales, videoporteros y sistemas modernos de apertura por proximidad con llaveros o tarjetas NFC en portales y garajes.</p>
+                <span class="card-badge">Domótica y Accesos</span>
+                <h3>Integraciones Domóticas y Porteros NFC</h3>
+                <p>Automatización inteligente en viviendas y edificios, instalación de videoporteros y sistemas modernos de apertura por proximidad con llaveros o tarjetas NFC.</p>
             </div>
 
             <div class="card">
@@ -737,9 +773,9 @@
         <div class="building-highlight">
             <div>
                 <span class="card-badge">Comunidades y Administradores de Fincas</span>
-                <h3>Especialistas en <span>Cuartos de Bombas</span> y Accesos de Edificios</h3>
+                <h3>Especialistas en <span>Cuartos de Bombas</span>, Domótica y Accesos</h3>
                 <p>Los edificios de mediana altura (4 a 8 plantas) requieren salas de máquinas y sistemas de acceso fiables que no dejen a los vecinos sin agua ni seguridad.</p>
-                <p>Diseñamos y saneamos maniobras eléctricas a medida con componentes industriales de primera calidad y esquemas claros para facilitar el mantenimiento.</p>
+                <p>Diseñamos y saneamos maniobras eléctricas e integraciones domóticas a medida con componentes industriales de primera calidad y esquemas claros.</p>
             </div>
 
             <ul class="building-list">
@@ -752,8 +788,8 @@
                     Cambio de placas antiguas a porteros digitales o videoporteros con lectores NFC integrados para acceso rápido sin llaves físicas copiables.
                 </li>
                 <li>
-                    <strong>⚙️ Pequeñas Automatizaciones y Zonas Comunes</strong>
-                    Temporizadores de escalera, sensores de movimiento LED en portales/garajes y adecuación de cuartos de contadores según REBT.
+                    <strong>⚙️ Integraciones Domóticas y Zonas Comunes</strong>
+                    Control inteligente de iluminación, temporizadores de escalera, sensores de movimiento LED en portales/garajes y adecuación según REBT.
                 </li>
             </ul>
         </div>
@@ -762,7 +798,7 @@
     <!-- Sección 3: Garantías -->
     <section id="garantias">
         <div class="section-title">
-            <h2>¿Por qué confiar en IET?</h2>
+            <h2>¿Por qué confiar en JBL?</h2>
             <p>Rigor técnico, seguridad normativa y atención directa con el instalador.</p>
         </div>
 
@@ -772,8 +808,8 @@
                 <p>Capacitado para firmar boletines eléctricos y legalizar instalaciones conforme al Reglamento Electrotécnico para Baja Tensión (REBT).</p>
             </div>
             <div class="feature-item">
-                <h4>✔ Automatización y Control</h4>
-                <p>Experiencia real en maniobras de bombeo, presostatos, temporización y control de accesos electrónicos.</p>
+                <h4>✔ Domótica y Control</h4>
+                <p>Experiencia real en integraciones domóticas, maniobras de bombeo, presostatos y control de accesos electrónicos.</p>
             </div>
             <div class="feature-item">
                 <h4>✔ Primeras Marcas</h4>
@@ -862,7 +898,7 @@
                 <div class="gallery-caption">Instalación de portero automático y control de acceso por proximidad NFC</div>
             </div>
 
-            <!-- CARRUSEL 3: VIVIENDAS Y BOLETINES (vivienda1.jpg a vivienda5.jpg) -->
+            <!-- CARRUSEL 3: VIVIENDAS Y DOMÓTICA (vivienda1.jpg a vivienda5.jpg) -->
             <div class="gallery-item">
                 <div class="carousel-container" data-carousel="2">
                     <span class="slide-counter">1 / 5</span>
@@ -893,7 +929,7 @@
                         <span class="carousel-dot" onclick="irASlide(2, 4)"></span>
                     </div>
                 </div>
-                <div class="gallery-caption">Renovación de cuadro eléctrico en vivienda y emisión de Boletín CIE</div>
+                <div class="gallery-caption">Renovación de cuadro eléctrico en vivienda, domótica y emisión de Boletín CIE</div>
             </div>
         </div>
     </section>
@@ -902,7 +938,7 @@
     <section id="contacto">
         <div class="section-title">
             <h2>Zonas de Servicio y Contacto</h2>
-            <p>¿Necesitas presupuesto para una vivienda, un boletín CIE o el cuadro de bombas de tu comunidad?</p>
+            <p>¿Necesitas presupuesto para una vivienda, domótica, un boletín CIE o el cuadro de bombas de tu comunidad?</p>
         </div>
 
         <div class="contact-container">
@@ -931,13 +967,18 @@
                 <h3 style="margin-bottom: 1rem;">Contacto Directo</h3>
 
                 <div class="contact-card-item">
-                    <span>Empresa Titular</span>
-                    <p>JBL TECH INTEGRACIONES SL</p>
+                    <span>Empresa Titular · NIF</span>
+                    <p>JBL TECH INTEGRACIONES SL · NIF: B19998004</p>
                 </div>
 
                 <div class="contact-card-item">
                     <span>Instalador Autorizado</span>
                     <p>Filemón Espinoza</p>
+                </div>
+
+                <div class="contact-card-item">
+                    <span>Dirección Fiscal</span>
+                    <p style="font-size: 0.93rem;">José Fonspertius N21 1º IZQ, 38008 Santa Cruz de Tenerife, España</p>
                 </div>
 
                 <div class="contact-card-item">
@@ -947,12 +988,12 @@
 
                 <div class="contact-card-item">
                     <span>Correo Electrónico</span>
-                    <a href="mailto:armandojarpa@gmail.com">armandojarpa@gmail.com</a>
+                    <a href="mailto:integracionesjbl@outlook.es">integracionesjbl@outlook.es</a>
                 </div>
 
                 <div class="contact-card-item">
                     <span>Horario de Atención</span>
-                    <p style="font-size: 0.95rem; font-weight: 500;">Lunes a Viernes de 08:00 a 19:00 (Consultar urgencias)</p>
+                    <p style="font-size: 0.93rem; font-weight: 500;">Lunes a Viernes de 08:00 a 19:00 (Consultar urgencias)</p>
                 </div>
 
                 <div style="margin-top: 1.25rem;">
@@ -971,9 +1012,9 @@
 
     <!-- Pie de página -->
     <footer>
-        <div class="brand-footer">Instalaciones Eléctricas Tenerife (IET) · JBL TECH INTEGRACIONES SL</div>
-        <p>© 2026 JBL TECH INTEGRACIONES SL. Todos los derechos reservados.</p>
-        <p style="margin-top: 0.35rem; font-size: 0.8rem;">Instalaciones eléctricas en viviendas, cuadros de bombeo, porteros NFC y boletines CIE en Tenerife.</p>
+        <div class="brand-footer">JBL Instalaciones Eléctricas &amp; Integraciones Domóticas · JBL TECH INTEGRACIONES SL</div>
+        <p>NIF: B19998004 · José Fonspertius N21 1º IZQ, 38008 Santa Cruz de Tenerife, España</p>
+        <p style="margin-top: 0.35rem; font-size: 0.82rem;">© 2026 JBL TECH INTEGRACIONES SL. Todos los derechos reservados.</p>
         <div class="legal-links">
             <a href="aviso-legal.html">Aviso Legal</a>
             <a href="aviso-legal.html#privacidad">Política de Privacidad</a>
