@@ -1,0 +1,586 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de Obras Realizadas | JBL Instalaciones Eléctricas Tenerife</title>
+    <meta name="description" content="Galería completa de 31 obras e instalaciones eléctricas, cuadros de mando, bombeo y domótica realizadas por JBL Instalaciones Eléctricas en Tenerife.">
+    <link rel="icon" type="image/jpeg" href="logo-iet-icono.jpg">
+    <style>
+        :root {
+            --bg-light: #ffffff;
+            --bg-soft: #f4f7fc;
+            --bg-card: #ffffff;
+            --brand-blue: #2c4390;
+            --brand-blue-mid: #3b5bdb;
+            --brand-blue-dark: #1d2e66;
+            --brand-blue-soft: #e8eefc;
+            --brand-red: #c20e1a;
+            --whatsapp-green: #22c55e;
+            --whatsapp-hover: #16a34a;
+            --text-main: #0f172a;
+            --text-muted: #475569;
+            --border-color: #dbe3f0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        /* Navegación */
+        header {
+            background-color: rgba(255, 255, 255, 0.97);
+            border-bottom: 1px solid var(--border-color);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: 0.85rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            backdrop-filter: blur(8px);
+            box-shadow: 0 2px 12px rgba(44, 67, 144, 0.06);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+            color: var(--text-main);
+        }
+
+        .logo img {
+            height: 46px;
+            width: auto;
+            display: block;
+            border-radius: 6px;
+        }
+
+        .logo-fallback {
+            background-color: var(--brand-blue);
+            color: #ffffff;
+            border: 2px solid var(--brand-red);
+            font-weight: 900;
+            font-size: 1.15rem;
+            padding: 0.3rem 0.65rem;
+            border-radius: 6px;
+            letter-spacing: 1px;
+        }
+
+        .logo-text {
+            font-weight: 800;
+            font-size: 1.05rem;
+            line-height: 1.2;
+            color: var(--brand-blue);
+        }
+
+        .logo-text span {
+            display: block;
+            font-size: 0.75rem;
+            color: var(--brand-red);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        nav {
+            display: flex;
+            gap: 1.4rem;
+            align-items: center;
+        }
+
+        nav a {
+            color: var(--text-main);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.92rem;
+            transition: color 0.2s;
+        }
+
+        nav a:hover, nav a.active {
+            color: var(--brand-blue-mid);
+        }
+
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            color: var(--brand-blue);
+            font-size: 1.5rem;
+            padding: 0.2rem 0.6rem;
+            cursor: pointer;
+            line-height: 1.2;
+        }
+
+        /* Sección Galería */
+        section {
+            padding: 3rem 5% 4.5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .top-bar {
+            margin-bottom: 1.75rem;
+        }
+
+        .btn-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.65rem 1.25rem;
+            background-color: var(--bg-soft);
+            color: var(--brand-blue);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 0.92rem;
+            text-decoration: none;
+            transition: background-color 0.2s, color 0.2s;
+        }
+
+        .btn-back:hover {
+            background-color: var(--brand-blue);
+            color: #ffffff;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 2.5rem;
+        }
+
+        .section-title h1 {
+            font-size: clamp(1.75rem, 3.5vw, 2.3rem);
+            margin-bottom: 0.5rem;
+            color: var(--brand-blue-dark);
+            font-weight: 800;
+        }
+
+        .section-title h1::after {
+            content: "";
+            display: block;
+            width: 44px;
+            height: 3px;
+            background-color: var(--brand-red);
+            margin: 0.55rem auto 0;
+            border-radius: 2px;
+        }
+
+        .section-title p {
+            color: var(--text-muted);
+            max-width: 650px;
+            margin: 0.75rem auto 0;
+        }
+
+        .works-mosaic-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 1.25rem;
+        }
+
+        .work-photo-card {
+            position: relative;
+            background-color: var(--bg-soft);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            overflow: hidden;
+            aspect-ratio: 4 / 3;
+            cursor: pointer;
+            transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+            box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+        }
+
+        .work-photo-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--brand-blue);
+            box-shadow: 0 10px 24px rgba(44, 67, 144, 0.14);
+        }
+
+        .work-photo-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+
+        .work-photo-card:hover img {
+            transform: scale(1.04);
+        }
+
+        .work-photo-badge {
+            position: absolute;
+            bottom: 10px;
+            left: 10px;
+            background-color: rgba(44, 67, 144, 0.9);
+            color: #ffffff;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 0.25rem 0.65rem;
+            border-radius: 6px;
+            z-index: 2;
+        }
+
+        .work-photo-missing {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #eef2fa 0%, #e2e8f0 100%);
+            color: var(--brand-blue);
+            text-align: center;
+            padding: 1rem;
+            font-size: 0.85rem;
+            font-weight: 700;
+        }
+
+        .work-photo-missing span {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            font-weight: 500;
+            margin-top: 0.25rem;
+        }
+
+        /* Visor Ampliado (Lightbox) */
+        .lightbox-modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background-color: rgba(15, 23, 42, 0.94);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+        }
+
+        .lightbox-modal.open {
+            display: flex;
+        }
+
+        .lightbox-content {
+            position: relative;
+            max-width: 95vw;
+            max-height: 90vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .lightbox-content img {
+            max-width: 100%;
+            max-height: 82vh;
+            border-radius: 10px;
+            border: 2px solid #ffffff;
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.5);
+            object-fit: contain;
+        }
+
+        .lightbox-caption {
+            color: #ffffff;
+            font-weight: 700;
+            margin-top: 0.75rem;
+            font-size: 0.95rem;
+            text-align: center;
+        }
+
+        .lightbox-close {
+            position: fixed;
+            top: 20px;
+            right: 25px;
+            background-color: var(--brand-red);
+            color: #ffffff;
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            font-size: 1.3rem;
+            font-weight: bold;
+            cursor: pointer;
+            z-index: 2010;
+        }
+
+        .lightbox-nav {
+            position: fixed;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: rgba(44, 67, 144, 0.9);
+            color: #ffffff;
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            font-size: 1.4rem;
+            font-weight: bold;
+            cursor: pointer;
+            z-index: 2010;
+        }
+
+        .lightbox-nav:hover, .lightbox-close:hover {
+            background-color: var(--brand-red);
+        }
+
+        .lightbox-prev { left: 20px; }
+        .lightbox-next { right: 20px; }
+
+        /* Botón Flotante WhatsApp */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 22px;
+            right: 22px;
+            background-color: var(--whatsapp-green);
+            color: #fff;
+            padding: 0.85rem 1.25rem;
+            border-radius: 50px;
+            font-weight: 700;
+            text-decoration: none;
+            box-shadow: 0 8px 20px rgba(34, 197, 94, 0.35);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            z-index: 999;
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        .whatsapp-float:hover {
+            background-color: var(--whatsapp-hover);
+            transform: scale(1.05);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--brand-blue-dark);
+            color: #e2e8f0;
+            border-top: 3px solid var(--brand-blue);
+            padding: 2.5rem 5%;
+            text-align: center;
+            font-size: 0.88rem;
+            margin-top: 2rem;
+        }
+
+        footer .brand-footer {
+            color: #ffffff;
+            font-weight: 800;
+            margin-bottom: 0.35rem;
+            font-size: 1.02rem;
+        }
+
+        .legal-links {
+            margin-top: 1rem;
+            display: flex;
+            justify-content: center;
+            gap: 1.25rem;
+            flex-wrap: wrap;
+        }
+
+        .legal-links a {
+            color: #ffffff;
+            text-decoration: underline;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .legal-links a:hover {
+            color: #93c5fd;
+        }
+
+        @media (max-width: 768px) {
+            .menu-toggle {
+                display: block;
+            }
+            nav {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background-color: #ffffff;
+                flex-direction: column;
+                padding: 1rem 5%;
+                gap: 0.9rem;
+                border-bottom: 1px solid var(--border-color);
+                box-shadow: 0 8px 20px rgba(44, 67, 144, 0.12);
+                align-items: flex-start;
+            }
+            nav.open {
+                display: flex;
+            }
+            nav a {
+                width: 100%;
+                padding: 0.35rem 0;
+                font-size: 1rem;
+            }
+            .lightbox-prev { left: 10px; }
+            .lightbox-next { right: 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">
+            <img src="logo-iet-icono.jpg" alt="JBL" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+            <span class="logo-fallback" style="display:none;">JBL</span>
+            <div class="logo-text">
+                JBL Instalaciones Eléctricas
+                <span>&amp; Integraciones Domóticas</span>
+            </div>
+        </a>
+        <button class="menu-toggle" onclick="toggleMenu()" aria-label="Abrir menú">☰</button>
+        <nav id="main-nav">
+            <a href="index.html#servicios">Servicios</a>
+            <a href="index.html#comunidades">Comunidades y Domótica</a>
+            <a href="index.html#garantias">Garantías</a>
+            <a href="index.html#trabajos">Trabajos</a>
+            <a href="galeria.html" class="active">Galería de Obras</a>
+            <a href="index.html#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <section>
+        <div class="top-bar">
+            <a href="index.html" class="btn-back">← Volver al inicio</a>
+        </div>
+
+        <div class="section-title">
+            <h1>Galería de Obras Realizadas</h1>
+            <p>Muestra completa de instalaciones eléctricas, cuadros de mando, centralizaciones e iluminación LED en Tenerife. Haz clic en cualquier foto para ampliarla.</p>
+        </div>
+
+        <div class="works-mosaic-grid" id="contenedor-trabajos-31"></div>
+    </section>
+
+    <!-- Visor Ampliado -->
+    <div class="lightbox-modal" id="lightbox-obras" onclick="cerrarLightbox(event)">
+        <button class="lightbox-close" onclick="cerrarLightboxDirecto()" aria-label="Cerrar">✕</button>
+        <button class="lightbox-nav lightbox-prev" onclick="cambiarFotoLightbox(-1, event)" aria-label="Anterior">‹</button>
+        <div class="lightbox-content" onclick="event.stopPropagation()">
+            <img id="lightbox-img" src="" alt="Obra realizada JBL">
+            <div class="lightbox-caption" id="lightbox-texto"></div>
+        </div>
+        <button class="lightbox-nav lightbox-next" onclick="cambiarFotoLightbox(1, event)" aria-label="Siguiente">›</button>
+    </div>
+
+    <!-- Botón Flotante WhatsApp -->
+    <a href="https://wa.me/34624978227?text=Hola%20Filem%C3%B3n,%20vi%20la%20galer%C3%ADa%20de%20obras%20de%20JBL%20y%20quisiera%20pedir%20presupuesto." target="_blank" rel="noopener" class="whatsapp-float">
+        💬 WhatsApp
+    </a>
+
+    <footer>
+        <div class="brand-footer">JBL Instalaciones Eléctricas &amp; Integraciones Domóticas · JBL TECH INTEGRACIONES SL</div>
+        <p>NIF: B19998004 · José Fonspertius N21 1º IZQ, 38008 Santa Cruz de Tenerife, España</p>
+        <p style="margin-top: 0.35rem; font-size: 0.82rem;">© 2026 JBL TECH INTEGRACIONES SL. Todos los derechos reservados.</p>
+        <div class="legal-links">
+            <a href="aviso-legal.html">Aviso Legal</a>
+            <a href="aviso-legal.html#privacidad">Política de Privacidad</a>
+            <a href="aviso-legal.html#cookies">Política de Cookies</a>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const nav = document.getElementById('main-nav');
+            if (nav) nav.classList.toggle('open');
+        }
+
+        const TOTAL_TRABAJOS = 31;
+        const fotosFaltantes = new Set();
+        let fotoActualLightbox = 1;
+
+        function cargarGaleriaTrabajos() {
+            const grid = document.getElementById('contenedor-trabajos-31');
+            if (!grid) return;
+
+            for (let i = 1; i <= TOTAL_TRABAJOS; i++) {
+                const nombreArchivo = `TRABAJO_${i}.jpg`;
+                const card = document.createElement('div');
+                card.className = 'work-photo-card';
+                card.onclick = () => abrirLightbox(i);
+
+                card.innerHTML = `
+                    <span class="work-photo-badge">Obra #${i}</span>
+                    <img src="${nombreArchivo}" alt="Instalación eléctrica JBL - Trabajo ${i}" loading="lazy"
+                         onerror="marcarFaltante(${i}, this)">
+                    <div class="work-photo-missing" style="display:none;">
+                        📷 Espacio #${i}
+                        <span>Pendiente: ${nombreArchivo}</span>
+                    </div>
+                `;
+                grid.appendChild(card);
+            }
+        }
+
+        function marcarFaltante(numero, imgElement) {
+            fotosFaltantes.add(numero);
+            imgElement.style.display = 'none';
+            imgElement.nextElementSibling.style.display = 'flex';
+            const card = imgElement.parentElement;
+            card.onclick = null;
+            card.style.cursor = 'default';
+        }
+
+        function abrirLightbox(numero) {
+            if (fotosFaltantes.has(numero)) return;
+            fotoActualLightbox = numero;
+            actualizarLightbox();
+            document.getElementById('lightbox-obras').classList.add('open');
+        }
+
+        function actualizarLightbox() {
+            const img = document.getElementById('lightbox-img');
+            const texto = document.getElementById('lightbox-texto');
+            img.src = `TRABAJO_${fotoActualLightbox}.jpg`;
+            texto.textContent = `JBL Instalaciones Eléctricas & Domótica · Obra #${fotoActualLightbox} de ${TOTAL_TRABAJOS}`;
+        }
+
+        function cambiarFotoLightbox(direccion, event) {
+            if (event) event.stopPropagation();
+            let intentos = 0;
+            do {
+                fotoActualLightbox += direccion;
+                if (fotoActualLightbox < 1) fotoActualLightbox = TOTAL_TRABAJOS;
+                if (fotoActualLightbox > TOTAL_TRABAJOS) fotoActualLightbox = 1;
+                intentos++;
+            } while (fotosFaltantes.has(fotoActualLightbox) && intentos < TOTAL_TRABAJOS);
+
+            actualizarLightbox();
+        }
+
+        function cerrarLightbox(event) {
+            if (event.target.id === 'lightbox-obras') {
+                cerrarLightboxDirecto();
+            }
+        }
+
+        function cerrarLightboxDirecto() {
+            document.getElementById('lightbox-obras').classList.remove('open');
+        }
+
+        document.addEventListener('keydown', (e) => {
+            const modal = document.getElementById('lightbox-obras');
+            if (!modal || !modal.classList.contains('open')) return;
+            if (e.key === 'Escape') cerrarLightboxDirecto();
+            if (e.key === 'ArrowLeft') cambiarFotoLightbox(-1);
+            if (e.key === 'ArrowRight') cambiarFotoLightbox(1);
+        });
+
+        cargarGaleriaTrabajos();
+    </script>
+
+</body>
+</html>
